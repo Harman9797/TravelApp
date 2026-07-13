@@ -1,5 +1,6 @@
 package ca.harmandhaliwal.travel.dto;
 
+import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.Pattern;
@@ -9,6 +10,7 @@ import lombok.Data;
 import java.util.List;
 
 @Data
+@Schema(description = "Data Transfer Object for Flyer", name="Flyer")
 public class FlyerDto {
 
     @NotEmpty(message = "Name cannot be empty")
